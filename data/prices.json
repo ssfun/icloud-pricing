@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-07T04:51:19.485Z",
-  "priceVerifiedAt": "2026-12-07T04:51:19.485Z",
-  "fxUpdatedAt": "2026-12-07T00:00:01.000Z",
+  "lastUpdated": "2026-12-14T11:12:45.373Z",
+  "priceVerifiedAt": "2026-12-14T11:12:45.373Z",
+  "fxUpdatedAt": "2026-12-14T00:00:01.000Z",
   "source": "Apple Support + ExchangeRate-API",
   "appleSources": [
     "https://support.apple.com/en-us/108047"
@@ -15,27 +15,27 @@
         {
           "Name": "50GB",
           "Price": 59,
-          "PriceInCNY": 4.73
+          "PriceInCNY": 4.77
         },
         {
           "Name": "200GB",
           "Price": 149,
-          "PriceInCNY": 11.95
+          "PriceInCNY": 12.04
         },
         {
           "Name": "2TB",
           "Price": 599,
-          "PriceInCNY": 48.03
+          "PriceInCNY": 48.39
         },
         {
           "Name": "6TB",
           "Price": 3490,
-          "PriceInCNY": 279.85
+          "PriceInCNY": 281.95
         },
         {
           "Name": "12TB",
           "Price": 6990,
-          "PriceInCNY": 560.51
+          "PriceInCNY": 564.7
         }
       ]
     },
@@ -52,22 +52,22 @@
         {
           "Name": "200GB",
           "Price": 800,
-          "PriceInCNY": 19.3
+          "PriceInCNY": 19.32
         },
         {
           "Name": "2TB",
           "Price": 2500,
-          "PriceInCNY": 60.33
+          "PriceInCNY": 60.38
         },
         {
           "Name": "6TB",
           "Price": 8900,
-          "PriceInCNY": 214.76
+          "PriceInCNY": 214.94
         },
         {
           "Name": "12TB",
           "Price": 17900,
-          "PriceInCNY": 431.94
+          "PriceInCNY": 432.3
         }
       ]
     },
@@ -79,27 +79,27 @@
         {
           "Name": "50GB",
           "Price": 75,
-          "PriceInCNY": 5.37
+          "PriceInCNY": 5.42
         },
         {
           "Name": "200GB",
           "Price": 219,
-          "PriceInCNY": 15.68
+          "PriceInCNY": 15.83
         },
         {
           "Name": "2TB",
           "Price": 749,
-          "PriceInCNY": 53.63
+          "PriceInCNY": 54.14
         },
         {
           "Name": "6TB",
           "Price": 2999,
-          "PriceInCNY": 214.72
+          "PriceInCNY": 216.78
         },
         {
           "Name": "12TB",
           "Price": 5900,
-          "PriceInCNY": 422.42
+          "PriceInCNY": 426.48
         }
       ]
     },
@@ -111,27 +111,27 @@
         {
           "Name": "50GB",
           "Price": 15000,
-          "PriceInCNY": 5.44
+          "PriceInCNY": 5.45
         },
         {
           "Name": "200GB",
           "Price": 59000,
-          "PriceInCNY": 21.38
+          "PriceInCNY": 21.44
         },
         {
           "Name": "2TB",
           "Price": 199000,
-          "PriceInCNY": 72.11
+          "PriceInCNY": 72.3
         },
         {
           "Name": "6TB",
           "Price": 599000,
-          "PriceInCNY": 217.05
+          "PriceInCNY": 217.64
         },
         {
           "Name": "12TB",
           "Price": 1199000,
-          "PriceInCNY": 434.47
+          "PriceInCNY": 435.64
         }
       ]
     },
@@ -143,27 +143,27 @@
         {
           "Name": "50GB",
           "Price": 1100,
-          "PriceInCNY": 5.57
+          "PriceInCNY": 5.55
         },
         {
           "Name": "200GB",
           "Price": 4400,
-          "PriceInCNY": 22.27
+          "PriceInCNY": 22.21
         },
         {
           "Name": "2TB",
           "Price": 14000,
-          "PriceInCNY": 70.87
+          "PriceInCNY": 70.67
         },
         {
           "Name": "6TB",
           "Price": 44000,
-          "PriceInCNY": 222.73
+          "PriceInCNY": 222.11
         },
         {
           "Name": "12TB",
           "Price": 88000,
-          "PriceInCNY": 445.46
+          "PriceInCNY": 444.21
         }
       ]
     },
@@ -175,27 +175,27 @@
         {
           "Name": "50GB",
           "Price": 17,
-          "PriceInCNY": 5.74
+          "PriceInCNY": 5.73
         },
         {
           "Name": "200GB",
           "Price": 49,
-          "PriceInCNY": 16.53
+          "PriceInCNY": 16.51
         },
         {
           "Name": "2TB",
           "Price": 179,
-          "PriceInCNY": 60.39
+          "PriceInCNY": 60.33
         },
         {
           "Name": "6TB",
           "Price": 499,
-          "PriceInCNY": 168.35
+          "PriceInCNY": 168.18
         },
         {
           "Name": "12TB",
           "Price": 999,
-          "PriceInCNY": 337.04
+          "PriceInCNY": 336.69
         }
       ]
     },
@@ -212,22 +212,54 @@
         {
           "Name": "200GB",
           "Price": 59.99,
-          "PriceInCNY": 22.96
+          "PriceInCNY": 22.99
         },
         {
           "Name": "2TB",
           "Price": 199.99,
-          "PriceInCNY": 76.53
+          "PriceInCNY": 76.63
         },
         {
           "Name": "6TB",
           "Price": 599.99,
-          "PriceInCNY": 229.6
+          "PriceInCNY": 229.89
         },
         {
           "Name": "12TB",
           "Price": 1199.99,
-          "PriceInCNY": 459.2
+          "PriceInCNY": 459.79
+        }
+      ]
+    },
+    {
+      "CountryISO": "CA",
+      "Country": "Canada",
+      "Currency": "CAD",
+      "Plans": [
+        {
+          "Name": "50GB",
+          "Price": 1.29,
+          "PriceInCNY": 5.99
+        },
+        {
+          "Name": "200GB",
+          "Price": 3.99,
+          "PriceInCNY": 18.54
+        },
+        {
+          "Name": "2TB",
+          "Price": 12.99,
+          "PriceInCNY": 60.35
+        },
+        {
+          "Name": "6TB",
+          "Price": 39.99,
+          "PriceInCNY": 185.79
+        },
+        {
+          "Name": "12TB",
+          "Price": 79.99,
+          "PriceInCNY": 371.62
         }
       ]
     },
@@ -264,38 +296,6 @@
       ]
     },
     {
-      "CountryISO": "CA",
-      "Country": "Canada",
-      "Currency": "CAD",
-      "Plans": [
-        {
-          "Name": "50GB",
-          "Price": 1.29,
-          "PriceInCNY": 6.06
-        },
-        {
-          "Name": "200GB",
-          "Price": 3.99,
-          "PriceInCNY": 18.74
-        },
-        {
-          "Name": "2TB",
-          "Price": 12.99,
-          "PriceInCNY": 61.02
-        },
-        {
-          "Name": "6TB",
-          "Price": 39.99,
-          "PriceInCNY": 187.84
-        },
-        {
-          "Name": "12TB",
-          "Price": 79.99,
-          "PriceInCNY": 375.73
-        }
-      ]
-    },
-    {
       "CountryISO": "TW",
       "Country": "Taiwan",
       "Currency": "TWD",
@@ -303,27 +303,27 @@
         {
           "Name": "50GB",
           "Price": 30,
-          "PriceInCNY": 6.06
+          "PriceInCNY": 6.07
         },
         {
           "Name": "200GB",
           "Price": 90,
-          "PriceInCNY": 18.17
+          "PriceInCNY": 18.21
         },
         {
           "Name": "2TB",
           "Price": 300,
-          "PriceInCNY": 60.58
+          "PriceInCNY": 60.71
         },
         {
           "Name": "6TB",
           "Price": 900,
-          "PriceInCNY": 181.74
+          "PriceInCNY": 182.12
         },
         {
           "Name": "12TB",
           "Price": 1790,
-          "PriceInCNY": 361.47
+          "PriceInCNY": 362.22
         }
       ]
     },
@@ -335,27 +335,27 @@
         {
           "Name": "50GB",
           "Price": 59,
-          "PriceInCNY": 6.14
+          "PriceInCNY": 6.16
         },
         {
           "Name": "200GB",
           "Price": 199,
-          "PriceInCNY": 20.71
+          "PriceInCNY": 20.78
         },
         {
           "Name": "2TB",
           "Price": 699,
-          "PriceInCNY": 72.75
+          "PriceInCNY": 72.98
         },
         {
           "Name": "6TB",
           "Price": 1990,
-          "PriceInCNY": 207.1
+          "PriceInCNY": 207.76
         },
         {
           "Name": "12TB",
           "Price": 3990,
-          "PriceInCNY": 415.25
+          "PriceInCNY": 416.56
         }
       ]
     },
@@ -372,54 +372,22 @@
         {
           "Name": "200GB",
           "Price": 179.99,
-          "PriceInCNY": 22.27
+          "PriceInCNY": 22.26
         },
         {
           "Name": "2TB",
           "Price": 599.99,
-          "PriceInCNY": 74.22
+          "PriceInCNY": 74.21
         },
         {
           "Name": "6TB",
           "Price": 1799.99,
-          "PriceInCNY": 222.66
+          "PriceInCNY": 222.63
         },
         {
           "Name": "12TB",
           "Price": 3599.99,
-          "PriceInCNY": 445.33
-        }
-      ]
-    },
-    {
-      "CountryISO": "MY",
-      "Country": "Malaysia",
-      "Currency": "MYR",
-      "Plans": [
-        {
-          "Name": "50GB",
-          "Price": 3.9,
-          "PriceInCNY": 6.21
-        },
-        {
-          "Name": "200GB",
-          "Price": 11.9,
-          "PriceInCNY": 18.94
-        },
-        {
-          "Name": "2TB",
-          "Price": 44.9,
-          "PriceInCNY": 71.48
-        },
-        {
-          "Name": "6TB",
-          "Price": 129.9,
-          "PriceInCNY": 206.79
-        },
-        {
-          "Name": "12TB",
-          "Price": 269.9,
-          "PriceInCNY": 429.65
+          "PriceInCNY": 445.26
         }
       ]
     },
@@ -436,22 +404,54 @@
         {
           "Name": "200GB",
           "Price": 8900,
-          "PriceInCNY": 22.2
+          "PriceInCNY": 22.23
         },
         {
           "Name": "2TB",
           "Price": 29900,
-          "PriceInCNY": 74.58
+          "PriceInCNY": 74.67
         },
         {
           "Name": "6TB",
           "Price": 89900,
-          "PriceInCNY": 224.23
+          "PriceInCNY": 224.52
         },
         {
           "Name": "12TB",
           "Price": 179900,
-          "PriceInCNY": 448.71
+          "PriceInCNY": 449.28
+        }
+      ]
+    },
+    {
+      "CountryISO": "MY",
+      "Country": "Malaysia",
+      "Currency": "MYR",
+      "Plans": [
+        {
+          "Name": "50GB",
+          "Price": 3.9,
+          "PriceInCNY": 6.26
+        },
+        {
+          "Name": "200GB",
+          "Price": 11.9,
+          "PriceInCNY": 19.09
+        },
+        {
+          "Name": "2TB",
+          "Price": 44.9,
+          "PriceInCNY": 72.03
+        },
+        {
+          "Name": "6TB",
+          "Price": 129.9,
+          "PriceInCNY": 208.4
+        },
+        {
+          "Name": "12TB",
+          "Price": 269.9,
+          "PriceInCNY": 433.01
         }
       ]
     },
@@ -463,59 +463,27 @@
         {
           "Name": "50GB",
           "Price": 1300,
-          "PriceInCNY": 6.36
+          "PriceInCNY": 6.31
         },
         {
           "Name": "200GB",
           "Price": 4500,
-          "PriceInCNY": 22.01
+          "PriceInCNY": 21.86
         },
         {
           "Name": "2TB",
           "Price": 14900,
-          "PriceInCNY": 72.88
+          "PriceInCNY": 72.37
         },
         {
           "Name": "6TB",
           "Price": 39900,
-          "PriceInCNY": 195.16
+          "PriceInCNY": 193.79
         },
         {
           "Name": "12TB",
           "Price": 66900,
-          "PriceInCNY": 327.23
-        }
-      ]
-    },
-    {
-      "CountryISO": "VN",
-      "Country": "Vietnam",
-      "Currency": "VND",
-      "Plans": [
-        {
-          "Name": "50GB",
-          "Price": 25000,
-          "PriceInCNY": 6.4
-        },
-        {
-          "Name": "200GB",
-          "Price": 89000,
-          "PriceInCNY": 22.78
-        },
-        {
-          "Name": "2TB",
-          "Price": 299000,
-          "PriceInCNY": 76.52
-        },
-        {
-          "Name": "6TB",
-          "Price": 899000,
-          "PriceInCNY": 230.07
-        },
-        {
-          "Name": "12TB",
-          "Price": 1799000,
-          "PriceInCNY": 460.39
+          "PriceInCNY": 324.92
         }
       ]
     },
@@ -527,27 +495,59 @@
         {
           "Name": "50GB",
           "Price": 990,
-          "PriceInCNY": 6.41
+          "PriceInCNY": 6.4
         },
         {
           "Name": "200GB",
           "Price": 3290,
-          "PriceInCNY": 21.29
+          "PriceInCNY": 21.27
         },
         {
           "Name": "2TB",
           "Price": 10990,
-          "PriceInCNY": 71.11
+          "PriceInCNY": 71.03
         },
         {
           "Name": "6TB",
           "Price": 32990,
-          "PriceInCNY": 213.46
+          "PriceInCNY": 213.23
         },
         {
           "Name": "12TB",
           "Price": 64990,
-          "PriceInCNY": 420.51
+          "PriceInCNY": 420.07
+        }
+      ]
+    },
+    {
+      "CountryISO": "VN",
+      "Country": "Vietnam",
+      "Currency": "VND",
+      "Plans": [
+        {
+          "Name": "50GB",
+          "Price": 25000,
+          "PriceInCNY": 6.41
+        },
+        {
+          "Name": "200GB",
+          "Price": 89000,
+          "PriceInCNY": 22.83
+        },
+        {
+          "Name": "2TB",
+          "Price": 299000,
+          "PriceInCNY": 76.71
+        },
+        {
+          "Name": "6TB",
+          "Price": 899000,
+          "PriceInCNY": 230.65
+        },
+        {
+          "Name": "12TB",
+          "Price": 1799000,
+          "PriceInCNY": 461.55
         }
       ]
     },
@@ -559,27 +559,27 @@
         {
           "Name": "50GB",
           "Price": 1.49,
-          "PriceInCNY": 6.54
+          "PriceInCNY": 6.52
         },
         {
           "Name": "200GB",
           "Price": 4.49,
-          "PriceInCNY": 19.7
+          "PriceInCNY": 19.63
         },
         {
           "Name": "2TB",
           "Price": 14.99,
-          "PriceInCNY": 65.78
+          "PriceInCNY": 65.54
         },
         {
           "Name": "6TB",
           "Price": 44.99,
-          "PriceInCNY": 197.42
+          "PriceInCNY": 196.72
         },
         {
           "Name": "12TB",
           "Price": 89.99,
-          "PriceInCNY": 394.89
+          "PriceInCNY": 393.49
         }
       ]
     },
@@ -591,27 +591,27 @@
         {
           "Name": "50GB",
           "Price": 49.99,
-          "PriceInCNY": 6.54
+          "PriceInCNY": 6.53
         },
         {
           "Name": "200GB",
           "Price": 169.99,
-          "PriceInCNY": 22.24
+          "PriceInCNY": 22.19
         },
         {
           "Name": "2TB",
           "Price": 549.99,
-          "PriceInCNY": 71.94
+          "PriceInCNY": 71.81
         },
         {
           "Name": "6TB",
           "Price": 1699.99,
-          "PriceInCNY": 222.38
+          "PriceInCNY": 221.95
         },
         {
           "Name": "12TB",
           "Price": 3399.99,
-          "PriceInCNY": 444.75
+          "PriceInCNY": 443.91
         }
       ]
     },
@@ -623,27 +623,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -655,27 +655,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -687,27 +687,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -719,27 +719,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -751,27 +751,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -783,27 +783,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 3.49,
-          "PriceInCNY": 23.28
+          "PriceInCNY": 23.35
         },
         {
           "Name": "2TB",
           "Price": 11.99,
-          "PriceInCNY": 79.97
+          "PriceInCNY": 80.21
         },
         {
           "Name": "6TB",
           "Price": 34.99,
-          "PriceInCNY": 233.38
+          "PriceInCNY": 234.08
         },
         {
           "Name": "12TB",
           "Price": 69.99,
-          "PriceInCNY": 466.83
+          "PriceInCNY": 468.23
         }
       ]
     },
@@ -815,27 +815,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -847,27 +847,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 3.49,
-          "PriceInCNY": 23.28
+          "PriceInCNY": 23.35
         },
         {
           "Name": "2TB",
           "Price": 11.99,
-          "PriceInCNY": 79.97
+          "PriceInCNY": 80.21
         },
         {
           "Name": "6TB",
           "Price": 34.99,
-          "PriceInCNY": 233.38
+          "PriceInCNY": 234.08
         },
         {
           "Name": "12TB",
           "Price": 69.99,
-          "PriceInCNY": 466.83
+          "PriceInCNY": 468.23
         }
       ]
     },
@@ -879,27 +879,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -911,27 +911,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 10.99,
-          "PriceInCNY": 73.3
+          "PriceInCNY": 73.52
         },
         {
           "Name": "6TB",
           "Price": 32.99,
-          "PriceInCNY": 220.04
+          "PriceInCNY": 220.7
         },
         {
           "Name": "12TB",
           "Price": 64.99,
-          "PriceInCNY": 433.48
+          "PriceInCNY": 434.78
         }
       ]
     },
@@ -943,27 +943,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 3.49,
-          "PriceInCNY": 23.28
+          "PriceInCNY": 23.35
         },
         {
           "Name": "2TB",
           "Price": 11.99,
-          "PriceInCNY": 79.97
+          "PriceInCNY": 80.21
         },
         {
           "Name": "6TB",
           "Price": 34.99,
-          "PriceInCNY": 233.38
+          "PriceInCNY": 234.08
         },
         {
           "Name": "12TB",
           "Price": 69.99,
-          "PriceInCNY": 466.83
+          "PriceInCNY": 468.23
         }
       ]
     },
@@ -975,27 +975,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -1007,27 +1007,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -1039,27 +1039,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -1071,27 +1071,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 10.99,
-          "PriceInCNY": 73.3
+          "PriceInCNY": 73.52
         },
         {
           "Name": "6TB",
           "Price": 32.99,
-          "PriceInCNY": 220.04
+          "PriceInCNY": 220.7
         },
         {
           "Name": "12TB",
           "Price": 64.99,
-          "PriceInCNY": 433.48
+          "PriceInCNY": 434.78
         }
       ]
     },
@@ -1103,27 +1103,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -1135,27 +1135,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -1167,27 +1167,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -1199,27 +1199,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -1231,27 +1231,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 3.49,
-          "PriceInCNY": 23.28
+          "PriceInCNY": 23.35
         },
         {
           "Name": "2TB",
           "Price": 11.99,
-          "PriceInCNY": 79.97
+          "PriceInCNY": 80.21
         },
         {
           "Name": "6TB",
           "Price": 34.99,
-          "PriceInCNY": 233.38
+          "PriceInCNY": 234.08
         },
         {
           "Name": "12TB",
           "Price": 69.99,
-          "PriceInCNY": 466.83
+          "PriceInCNY": 468.23
         }
       ]
     },
@@ -1263,27 +1263,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 3.49,
-          "PriceInCNY": 23.28
+          "PriceInCNY": 23.35
         },
         {
           "Name": "2TB",
           "Price": 11.99,
-          "PriceInCNY": 79.97
+          "PriceInCNY": 80.21
         },
         {
           "Name": "6TB",
           "Price": 34.99,
-          "PriceInCNY": 233.38
+          "PriceInCNY": 234.08
         },
         {
           "Name": "12TB",
           "Price": 69.99,
-          "PriceInCNY": 466.83
+          "PriceInCNY": 468.23
         }
       ]
     },
@@ -1295,27 +1295,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -1327,27 +1327,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -1359,27 +1359,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -1391,27 +1391,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -1423,27 +1423,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -1455,27 +1455,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -1487,27 +1487,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -1519,27 +1519,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -1551,27 +1551,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -1583,27 +1583,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -1615,27 +1615,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 3.49,
-          "PriceInCNY": 23.28
+          "PriceInCNY": 23.35
         },
         {
           "Name": "2TB",
           "Price": 11.99,
-          "PriceInCNY": 79.97
+          "PriceInCNY": 80.21
         },
         {
           "Name": "6TB",
           "Price": 34.99,
-          "PriceInCNY": 233.38
+          "PriceInCNY": 234.08
         },
         {
           "Name": "12TB",
           "Price": 69.99,
-          "PriceInCNY": 466.83
+          "PriceInCNY": 468.23
         }
       ]
     },
@@ -1647,27 +1647,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 3.49,
-          "PriceInCNY": 23.28
+          "PriceInCNY": 23.35
         },
         {
           "Name": "2TB",
           "Price": 11.99,
-          "PriceInCNY": 79.97
+          "PriceInCNY": 80.21
         },
         {
           "Name": "6TB",
           "Price": 34.99,
-          "PriceInCNY": 233.38
+          "PriceInCNY": 234.08
         },
         {
           "Name": "12TB",
           "Price": 69.99,
-          "PriceInCNY": 466.83
+          "PriceInCNY": 468.23
         }
       ]
     },
@@ -1679,27 +1679,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -1711,27 +1711,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -1743,27 +1743,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -1775,27 +1775,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -1807,27 +1807,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -1839,27 +1839,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -1871,27 +1871,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -1903,27 +1903,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -1935,27 +1935,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 3.49,
-          "PriceInCNY": 23.28
+          "PriceInCNY": 23.35
         },
         {
           "Name": "2TB",
           "Price": 11.99,
-          "PriceInCNY": 79.97
+          "PriceInCNY": 80.21
         },
         {
           "Name": "6TB",
           "Price": 34.99,
-          "PriceInCNY": 233.38
+          "PriceInCNY": 234.08
         },
         {
           "Name": "12TB",
           "Price": 69.99,
-          "PriceInCNY": 466.83
+          "PriceInCNY": 468.23
         }
       ]
     },
@@ -1967,27 +1967,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 10.99,
-          "PriceInCNY": 73.3
+          "PriceInCNY": 73.52
         },
         {
           "Name": "6TB",
           "Price": 32.99,
-          "PriceInCNY": 220.04
+          "PriceInCNY": 220.7
         },
         {
           "Name": "12TB",
           "Price": 64.99,
-          "PriceInCNY": 433.48
+          "PriceInCNY": 434.78
         }
       ]
     },
@@ -1999,27 +1999,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 10.99,
-          "PriceInCNY": 73.3
+          "PriceInCNY": 73.52
         },
         {
           "Name": "6TB",
           "Price": 32.99,
-          "PriceInCNY": 220.04
+          "PriceInCNY": 220.7
         },
         {
           "Name": "12TB",
           "Price": 64.99,
-          "PriceInCNY": 433.48
+          "PriceInCNY": 434.78
         }
       ]
     },
@@ -2031,27 +2031,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -2063,27 +2063,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -2095,27 +2095,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -2127,27 +2127,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 3.29,
-          "PriceInCNY": 21.94
+          "PriceInCNY": 22.01
         },
         {
           "Name": "2TB",
           "Price": 10.99,
-          "PriceInCNY": 73.3
+          "PriceInCNY": 73.52
         },
         {
           "Name": "6TB",
           "Price": 32.99,
-          "PriceInCNY": 220.04
+          "PriceInCNY": 220.7
         },
         {
           "Name": "12TB",
           "Price": 64.99,
-          "PriceInCNY": 433.48
+          "PriceInCNY": 434.78
         }
       ]
     },
@@ -2159,27 +2159,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -2191,27 +2191,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -2223,27 +2223,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -2255,27 +2255,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -2287,27 +2287,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -2319,27 +2319,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -2351,27 +2351,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 3.49,
-          "PriceInCNY": 23.28
+          "PriceInCNY": 23.35
         },
         {
           "Name": "2TB",
           "Price": 11.99,
-          "PriceInCNY": 79.97
+          "PriceInCNY": 80.21
         },
         {
           "Name": "6TB",
           "Price": 34.99,
-          "PriceInCNY": 233.38
+          "PriceInCNY": 234.08
         },
         {
           "Name": "12TB",
           "Price": 69.99,
-          "PriceInCNY": 466.83
+          "PriceInCNY": 468.23
         }
       ]
     },
@@ -2383,27 +2383,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -2415,27 +2415,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -2447,27 +2447,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -2479,27 +2479,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -2511,27 +2511,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -2543,27 +2543,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -2575,27 +2575,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -2607,27 +2607,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -2639,27 +2639,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -2671,27 +2671,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -2703,27 +2703,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -2735,27 +2735,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -2767,27 +2767,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -2799,27 +2799,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -2831,27 +2831,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -2863,27 +2863,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 3.49,
-          "PriceInCNY": 23.28
+          "PriceInCNY": 23.35
         },
         {
           "Name": "2TB",
           "Price": 11.99,
-          "PriceInCNY": 79.97
+          "PriceInCNY": 80.21
         },
         {
           "Name": "6TB",
           "Price": 34.99,
-          "PriceInCNY": 233.38
+          "PriceInCNY": 234.08
         },
         {
           "Name": "12TB",
           "Price": 69.99,
-          "PriceInCNY": 466.83
+          "PriceInCNY": 468.23
         }
       ]
     },
@@ -2895,27 +2895,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -2927,27 +2927,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -2959,27 +2959,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -2991,27 +2991,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -3023,27 +3023,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -3055,27 +3055,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -3087,27 +3087,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -3119,27 +3119,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -3151,27 +3151,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -3183,27 +3183,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -3215,27 +3215,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -3247,27 +3247,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 3.49,
-          "PriceInCNY": 23.28
+          "PriceInCNY": 23.35
         },
         {
           "Name": "2TB",
           "Price": 11.99,
-          "PriceInCNY": 79.97
+          "PriceInCNY": 80.21
         },
         {
           "Name": "6TB",
           "Price": 34.99,
-          "PriceInCNY": 233.38
+          "PriceInCNY": 234.08
         },
         {
           "Name": "12TB",
           "Price": 69.99,
-          "PriceInCNY": 466.83
+          "PriceInCNY": 468.23
         }
       ]
     },
@@ -3279,27 +3279,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 3.49,
-          "PriceInCNY": 23.28
+          "PriceInCNY": 23.35
         },
         {
           "Name": "2TB",
           "Price": 11.99,
-          "PriceInCNY": 79.97
+          "PriceInCNY": 80.21
         },
         {
           "Name": "6TB",
           "Price": 34.99,
-          "PriceInCNY": 233.38
+          "PriceInCNY": 234.08
         },
         {
           "Name": "12TB",
           "Price": 69.99,
-          "PriceInCNY": 466.83
+          "PriceInCNY": 468.23
         }
       ]
     },
@@ -3311,27 +3311,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -3343,27 +3343,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -3375,27 +3375,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -3407,27 +3407,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -3439,27 +3439,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -3471,27 +3471,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 10.99,
-          "PriceInCNY": 73.3
+          "PriceInCNY": 73.52
         },
         {
           "Name": "6TB",
           "Price": 32.99,
-          "PriceInCNY": 220.04
+          "PriceInCNY": 220.7
         },
         {
           "Name": "12TB",
           "Price": 64.99,
-          "PriceInCNY": 433.48
+          "PriceInCNY": 434.78
         }
       ]
     },
@@ -3503,27 +3503,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -3535,27 +3535,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -3567,27 +3567,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -3599,27 +3599,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -3631,27 +3631,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -3663,27 +3663,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 3.49,
-          "PriceInCNY": 23.28
+          "PriceInCNY": 23.35
         },
         {
           "Name": "2TB",
           "Price": 11.99,
-          "PriceInCNY": 79.97
+          "PriceInCNY": 80.21
         },
         {
           "Name": "6TB",
           "Price": 34.99,
-          "PriceInCNY": 233.38
+          "PriceInCNY": 234.08
         },
         {
           "Name": "12TB",
           "Price": 69.99,
-          "PriceInCNY": 466.83
+          "PriceInCNY": 468.23
         }
       ]
     },
@@ -3695,27 +3695,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -3727,27 +3727,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -3759,27 +3759,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 10.99,
-          "PriceInCNY": 73.3
+          "PriceInCNY": 73.52
         },
         {
           "Name": "6TB",
           "Price": 32.99,
-          "PriceInCNY": 220.04
+          "PriceInCNY": 220.7
         },
         {
           "Name": "12TB",
           "Price": 64.99,
-          "PriceInCNY": 433.48
+          "PriceInCNY": 434.78
         }
       ]
     },
@@ -3791,27 +3791,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -3823,27 +3823,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -3855,27 +3855,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -3887,27 +3887,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -3919,27 +3919,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -3951,27 +3951,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 19.94
+          "PriceInCNY": 20
         },
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 66.63
+          "PriceInCNY": 66.83
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 200.03
+          "PriceInCNY": 200.63
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 400.13
+          "PriceInCNY": 401.33
         }
       ]
     },
@@ -3983,27 +3983,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 3.49,
-          "PriceInCNY": 23.28
+          "PriceInCNY": 23.35
         },
         {
           "Name": "2TB",
           "Price": 11.99,
-          "PriceInCNY": 79.97
+          "PriceInCNY": 80.21
         },
         {
           "Name": "6TB",
           "Price": 34.99,
-          "PriceInCNY": 233.38
+          "PriceInCNY": 234.08
         },
         {
           "Name": "12TB",
           "Price": 69.99,
-          "PriceInCNY": 466.83
+          "PriceInCNY": 468.23
         }
       ]
     },
@@ -4015,27 +4015,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 6.6
+          "PriceInCNY": 6.62
         },
         {
           "Name": "200GB",
           "Price": 3.49,
-          "PriceInCNY": 23.28
+          "PriceInCNY": 23.35
         },
         {
           "Name": "2TB",
           "Price": 11.99,
-          "PriceInCNY": 79.97
+          "PriceInCNY": 80.21
         },
         {
           "Name": "6TB",
           "Price": 34.99,
-          "PriceInCNY": 233.38
+          "PriceInCNY": 234.08
         },
         {
           "Name": "12TB",
           "Price": 69.99,
-          "PriceInCNY": 466.83
+          "PriceInCNY": 468.23
         }
       ]
     },
@@ -4047,27 +4047,27 @@
         {
           "Name": "50GB",
           "Price": 4.99,
-          "PriceInCNY": 6.72
+          "PriceInCNY": 6.76
         },
         {
           "Name": "200GB",
           "Price": 14.99,
-          "PriceInCNY": 20.2
+          "PriceInCNY": 20.3
         },
         {
           "Name": "2TB",
           "Price": 49.99,
-          "PriceInCNY": 67.36
+          "PriceInCNY": 67.7
         },
         {
           "Name": "6TB",
           "Price": 149.99,
-          "PriceInCNY": 202.11
+          "PriceInCNY": 203.12
         },
         {
           "Name": "12TB",
           "Price": 299.99,
-          "PriceInCNY": 404.23
+          "PriceInCNY": 406.26
         }
       ]
     },
@@ -4079,27 +4079,27 @@
         {
           "Name": "50GB",
           "Price": 3.69,
-          "PriceInCNY": 6.76
+          "PriceInCNY": 6.78
         },
         {
           "Name": "200GB",
           "Price": 10.99,
-          "PriceInCNY": 20.14
+          "PriceInCNY": 20.2
         },
         {
           "Name": "2TB",
           "Price": 36.99,
-          "PriceInCNY": 67.78
+          "PriceInCNY": 67.98
         },
         {
           "Name": "6TB",
           "Price": 109.99,
-          "PriceInCNY": 201.55
+          "PriceInCNY": 202.15
         },
         {
           "Name": "12TB",
           "Price": 219.99,
-          "PriceInCNY": 403.11
+          "PriceInCNY": 404.32
         }
       ]
     },
@@ -4111,59 +4111,27 @@
         {
           "Name": "50GB",
           "Price": 8,
-          "PriceInCNY": 6.81
+          "PriceInCNY": 6.84
         },
         {
           "Name": "200GB",
           "Price": 23,
-          "PriceInCNY": 19.59
+          "PriceInCNY": 19.65
         },
         {
           "Name": "2TB",
           "Price": 78,
-          "PriceInCNY": 66.44
+          "PriceInCNY": 66.64
         },
         {
           "Name": "6TB",
           "Price": 238,
-          "PriceInCNY": 202.74
+          "PriceInCNY": 203.35
         },
         {
           "Name": "12TB",
           "Price": 468,
-          "PriceInCNY": 398.67
-        }
-      ]
-    },
-    {
-      "CountryISO": "TH",
-      "Country": "Thailand",
-      "Currency": "THB",
-      "Plans": [
-        {
-          "Name": "50GB",
-          "Price": 35,
-          "PriceInCNY": 6.87
-        },
-        {
-          "Name": "200GB",
-          "Price": 99,
-          "PriceInCNY": 19.43
-        },
-        {
-          "Name": "2TB",
-          "Price": 399,
-          "PriceInCNY": 78.3
-        },
-        {
-          "Name": "6TB",
-          "Price": 1190,
-          "PriceInCNY": 233.52
-        },
-        {
-          "Name": "12TB",
-          "Price": 2390,
-          "PriceInCNY": 469
+          "PriceInCNY": 399.86
         }
       ]
     },
@@ -4175,27 +4143,91 @@
         {
           "Name": "50GB",
           "Price": 5.9,
-          "PriceInCNY": 6.9
+          "PriceInCNY": 6.88
         },
         {
           "Name": "200GB",
           "Price": 19.9,
-          "PriceInCNY": 23.29
+          "PriceInCNY": 23.19
         },
         {
           "Name": "2TB",
           "Price": 66.9,
-          "PriceInCNY": 78.28
+          "PriceInCNY": 77.97
         },
         {
           "Name": "6TB",
           "Price": 199.9,
-          "PriceInCNY": 233.92
+          "PriceInCNY": 232.98
         },
         {
           "Name": "12TB",
           "Price": 399.9,
-          "PriceInCNY": 467.95
+          "PriceInCNY": 466.09
+        }
+      ]
+    },
+    {
+      "CountryISO": "TH",
+      "Country": "Thailand",
+      "Currency": "THB",
+      "Plans": [
+        {
+          "Name": "50GB",
+          "Price": 35,
+          "PriceInCNY": 6.89
+        },
+        {
+          "Name": "200GB",
+          "Price": 99,
+          "PriceInCNY": 19.5
+        },
+        {
+          "Name": "2TB",
+          "Price": 399,
+          "PriceInCNY": 78.6
+        },
+        {
+          "Name": "6TB",
+          "Price": 1190,
+          "PriceInCNY": 234.43
+        },
+        {
+          "Name": "12TB",
+          "Price": 2390,
+          "PriceInCNY": 470.82
+        }
+      ]
+    },
+    {
+      "CountryISO": "KZ",
+      "Country": "Kazakhstan",
+      "Currency": "KZT",
+      "Plans": [
+        {
+          "Name": "50GB",
+          "Price": 499,
+          "PriceInCNY": 7.09
+        },
+        {
+          "Name": "200GB",
+          "Price": 1490,
+          "PriceInCNY": 21.17
+        },
+        {
+          "Name": "2TB",
+          "Price": 4990,
+          "PriceInCNY": 70.9
+        },
+        {
+          "Name": "6TB",
+          "Price": 14990,
+          "PriceInCNY": 212.97
+        },
+        {
+          "Name": "12TB",
+          "Price": 29990,
+          "PriceInCNY": 426.08
         }
       ]
     },
@@ -4207,59 +4239,27 @@
         {
           "Name": "50GB",
           "Price": 3.99,
-          "PriceInCNY": 7.1
+          "PriceInCNY": 7.12
         },
         {
           "Name": "200GB",
           "Price": 12.99,
-          "PriceInCNY": 23.1
+          "PriceInCNY": 23.17
         },
         {
           "Name": "2TB",
           "Price": 44.99,
-          "PriceInCNY": 80.02
+          "PriceInCNY": 80.26
         },
         {
           "Name": "6TB",
           "Price": 129.99,
-          "PriceInCNY": 231.21
+          "PriceInCNY": 231.9
         },
         {
           "Name": "12TB",
           "Price": 269.99,
-          "PriceInCNY": 480.22
-        }
-      ]
-    },
-    {
-      "CountryISO": "NZ",
-      "Country": "New Zealand",
-      "Currency": "NZD",
-      "Plans": [
-        {
-          "Name": "50GB",
-          "Price": 1.99,
-          "PriceInCNY": 7.14
-        },
-        {
-          "Name": "200GB",
-          "Price": 5.99,
-          "PriceInCNY": 21.48
-        },
-        {
-          "Name": "2TB",
-          "Price": 19.99,
-          "PriceInCNY": 71.68
-        },
-        {
-          "Name": "6TB",
-          "Price": 59.99,
-          "PriceInCNY": 215.13
-        },
-        {
-          "Name": "12TB",
-          "Price": 119.99,
-          "PriceInCNY": 430.29
+          "PriceInCNY": 481.66
         }
       ]
     },
@@ -4271,7 +4271,7 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 7.15
+          "PriceInCNY": 7.14
         },
         {
           "Name": "200GB",
@@ -4281,17 +4281,17 @@
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 72.11
+          "PriceInCNY": 72.1
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 216.49
+          "PriceInCNY": 216.43
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 433.04
+          "PriceInCNY": 432.94
         }
       ],
       "PriceRegionISO": "EU"
@@ -4304,7 +4304,7 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 7.15
+          "PriceInCNY": 7.14
         },
         {
           "Name": "200GB",
@@ -4314,17 +4314,17 @@
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 72.11
+          "PriceInCNY": 72.1
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 216.49
+          "PriceInCNY": 216.43
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 433.04
+          "PriceInCNY": 432.94
         }
       ]
     },
@@ -4336,7 +4336,7 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 7.15
+          "PriceInCNY": 7.14
         },
         {
           "Name": "200GB",
@@ -4346,17 +4346,17 @@
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 72.11
+          "PriceInCNY": 72.1
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 216.49
+          "PriceInCNY": 216.43
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 433.04
+          "PriceInCNY": 432.94
         }
       ],
       "PriceRegionISO": "EU"
@@ -4369,7 +4369,7 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 7.15
+          "PriceInCNY": 7.14
         },
         {
           "Name": "200GB",
@@ -4379,17 +4379,49 @@
         {
           "Name": "2TB",
           "Price": 9.99,
-          "PriceInCNY": 72.11
+          "PriceInCNY": 72.1
         },
         {
           "Name": "6TB",
           "Price": 29.99,
-          "PriceInCNY": 216.49
+          "PriceInCNY": 216.43
         },
         {
           "Name": "12TB",
           "Price": 59.99,
-          "PriceInCNY": 433.04
+          "PriceInCNY": 432.94
+        }
+      ]
+    },
+    {
+      "CountryISO": "NZ",
+      "Country": "New Zealand",
+      "Currency": "NZD",
+      "Plans": [
+        {
+          "Name": "50GB",
+          "Price": 1.99,
+          "PriceInCNY": 7.16
+        },
+        {
+          "Name": "200GB",
+          "Price": 5.99,
+          "PriceInCNY": 21.54
+        },
+        {
+          "Name": "2TB",
+          "Price": 19.99,
+          "PriceInCNY": 71.9
+        },
+        {
+          "Name": "6TB",
+          "Price": 59.99,
+          "PriceInCNY": 215.77
+        },
+        {
+          "Name": "12TB",
+          "Price": 119.99,
+          "PriceInCNY": 431.58
         }
       ]
     },
@@ -4401,59 +4433,27 @@
         {
           "Name": "50GB",
           "Price": 3.99,
-          "PriceInCNY": 7.25
-        },
-        {
-          "Name": "200GB",
-          "Price": 11.99,
-          "PriceInCNY": 21.79
-        },
-        {
-          "Name": "2TB",
-          "Price": 39.99,
-          "PriceInCNY": 72.68
-        },
-        {
-          "Name": "6TB",
-          "Price": 119.99,
-          "PriceInCNY": 218.07
-        },
-        {
-          "Name": "12TB",
-          "Price": 239.99,
-          "PriceInCNY": 436.17
-        }
-      ]
-    },
-    {
-      "CountryISO": "KZ",
-      "Country": "Kazakhstan",
-      "Currency": "KZT",
-      "Plans": [
-        {
-          "Name": "50GB",
-          "Price": 499,
           "PriceInCNY": 7.27
         },
         {
           "Name": "200GB",
-          "Price": 1490,
-          "PriceInCNY": 21.7
+          "Price": 11.99,
+          "PriceInCNY": 21.86
         },
         {
           "Name": "2TB",
-          "Price": 4990,
-          "PriceInCNY": 72.69
+          "Price": 39.99,
+          "PriceInCNY": 72.9
         },
         {
           "Name": "6TB",
-          "Price": 14990,
-          "PriceInCNY": 218.35
+          "Price": 119.99,
+          "PriceInCNY": 218.73
         },
         {
           "Name": "12TB",
-          "Price": 29990,
-          "PriceInCNY": 436.84
+          "Price": 239.99,
+          "PriceInCNY": 437.47
         }
       ]
     },
@@ -4465,59 +4465,27 @@
         {
           "Name": "50GB",
           "Price": 1.99,
-          "PriceInCNY": 7.33
+          "PriceInCNY": 7.36
         },
         {
           "Name": "200GB",
           "Price": 5.99,
-          "PriceInCNY": 22.07
+          "PriceInCNY": 22.14
         },
         {
           "Name": "2TB",
           "Price": 20.99,
-          "PriceInCNY": 77.35
+          "PriceInCNY": 77.58
         },
         {
           "Name": "6TB",
           "Price": 64.99,
-          "PriceInCNY": 239.49
+          "PriceInCNY": 240.21
         },
         {
           "Name": "12TB",
           "Price": 129.99,
-          "PriceInCNY": 479.02
-        }
-      ]
-    },
-    {
-      "CountryISO": "CO",
-      "Country": "Colombia",
-      "Currency": "COP",
-      "Plans": [
-        {
-          "Name": "50GB",
-          "Price": 3900,
-          "PriceInCNY": 7.37
-        },
-        {
-          "Name": "200GB",
-          "Price": 12900,
-          "PriceInCNY": 24.39
-        },
-        {
-          "Name": "2TB",
-          "Price": 44900,
-          "PriceInCNY": 84.88
-        },
-        {
-          "Name": "6TB",
-          "Price": 129900,
-          "PriceInCNY": 245.57
-        },
-        {
-          "Name": "12TB",
-          "Price": 269900,
-          "PriceInCNY": 510.23
+          "PriceInCNY": 480.46
         }
       ]
     },
@@ -4529,27 +4497,59 @@
         {
           "Name": "50GB",
           "Price": 25,
-          "PriceInCNY": 7.4
+          "PriceInCNY": 7.37
         },
         {
           "Name": "200GB",
           "Price": 79,
-          "PriceInCNY": 23.38
+          "PriceInCNY": 23.29
         },
         {
           "Name": "2TB",
           "Price": 249,
-          "PriceInCNY": 73.68
+          "PriceInCNY": 73.42
         },
         {
           "Name": "6TB",
           "Price": 749,
-          "PriceInCNY": 221.64
+          "PriceInCNY": 220.84
         },
         {
           "Name": "12TB",
           "Price": 1490,
-          "PriceInCNY": 440.92
+          "PriceInCNY": 439.32
+        }
+      ]
+    },
+    {
+      "CountryISO": "CO",
+      "Country": "Colombia",
+      "Currency": "COP",
+      "Plans": [
+        {
+          "Name": "50GB",
+          "Price": 3900,
+          "PriceInCNY": 7.41
+        },
+        {
+          "Name": "200GB",
+          "Price": 12900,
+          "PriceInCNY": 24.51
+        },
+        {
+          "Name": "2TB",
+          "Price": 44900,
+          "PriceInCNY": 85.32
+        },
+        {
+          "Name": "6TB",
+          "Price": 129900,
+          "PriceInCNY": 246.85
+        },
+        {
+          "Name": "12TB",
+          "Price": 269900,
+          "PriceInCNY": 512.9
         }
       ]
     },
@@ -4561,27 +4561,27 @@
         {
           "Name": "50GB",
           "Price": 180,
-          "PriceInCNY": 7.47
+          "PriceInCNY": 7.46
         },
         {
           "Name": "200GB",
           "Price": 540,
-          "PriceInCNY": 22.41
+          "PriceInCNY": 22.38
         },
         {
           "Name": "2TB",
           "Price": 1800,
-          "PriceInCNY": 74.7
+          "PriceInCNY": 74.61
         },
         {
           "Name": "6TB",
           "Price": 5500,
-          "PriceInCNY": 228.25
+          "PriceInCNY": 227.97
         },
         {
           "Name": "12TB",
           "Price": 11000,
-          "PriceInCNY": 456.51
+          "PriceInCNY": 455.95
         }
       ]
     },
@@ -4593,27 +4593,27 @@
         {
           "Name": "50GB",
           "Price": 3.9,
-          "PriceInCNY": 7.48
+          "PriceInCNY": 7.5
         },
         {
           "Name": "200GB",
           "Price": 12.9,
-          "PriceInCNY": 24.73
+          "PriceInCNY": 24.8
         },
         {
           "Name": "2TB",
           "Price": 42.9,
-          "PriceInCNY": 82.23
+          "PriceInCNY": 82.47
         },
         {
           "Name": "6TB",
           "Price": 129.9,
-          "PriceInCNY": 248.98
+          "PriceInCNY": 249.72
         },
         {
           "Name": "12TB",
           "Price": 259.9,
-          "PriceInCNY": 498.14
+          "PriceInCNY": 499.64
         }
       ]
     },
@@ -4625,27 +4625,27 @@
         {
           "Name": "50GB",
           "Price": 1.48,
-          "PriceInCNY": 7.59
+          "PriceInCNY": 7.62
         },
         {
           "Name": "200GB",
           "Price": 3.98,
-          "PriceInCNY": 20.42
+          "PriceInCNY": 20.48
         },
         {
           "Name": "2TB",
           "Price": 13.98,
-          "PriceInCNY": 71.73
+          "PriceInCNY": 71.94
         },
         {
           "Name": "6TB",
           "Price": 42.98,
-          "PriceInCNY": 220.52
+          "PriceInCNY": 221.18
         },
         {
           "Name": "12TB",
           "Price": 84.98,
-          "PriceInCNY": 436.01
+          "PriceInCNY": 437.32
         }
       ]
     },
@@ -4657,59 +4657,27 @@
         {
           "Name": "50GB",
           "Price": 12,
-          "PriceInCNY": 7.71
+          "PriceInCNY": 7.68
         },
         {
           "Name": "200GB",
           "Price": 39,
-          "PriceInCNY": 25.06
+          "PriceInCNY": 24.97
         },
         {
           "Name": "2TB",
           "Price": 129,
-          "PriceInCNY": 82.89
+          "PriceInCNY": 82.58
         },
         {
           "Name": "6TB",
           "Price": 399,
-          "PriceInCNY": 256.39
+          "PriceInCNY": 255.44
         },
         {
           "Name": "12TB",
           "Price": 799,
-          "PriceInCNY": 513.42
-        }
-      ]
-    },
-    {
-      "CountryISO": "HU",
-      "Country": "Hungary",
-      "Currency": "HUF",
-      "Plans": [
-        {
-          "Name": "50GB",
-          "Price": 399,
-          "PriceInCNY": 7.79
-        },
-        {
-          "Name": "200GB",
-          "Price": 1290,
-          "PriceInCNY": 25.19
-        },
-        {
-          "Name": "2TB",
-          "Price": 4490,
-          "PriceInCNY": 87.69
-        },
-        {
-          "Name": "6TB",
-          "Price": 12990,
-          "PriceInCNY": 253.71
-        },
-        {
-          "Name": "12TB",
-          "Price": 26990,
-          "PriceInCNY": 527.14
+          "PriceInCNY": 511.51
         }
       ]
     },
@@ -4721,27 +4689,59 @@
         {
           "Name": "50GB",
           "Price": 1,
-          "PriceInCNY": 7.82
+          "PriceInCNY": 7.76
         },
         {
           "Name": "200GB",
           "Price": 3,
-          "PriceInCNY": 23.46
+          "PriceInCNY": 23.28
         },
         {
           "Name": "2TB",
           "Price": 10,
-          "PriceInCNY": 78.19
+          "PriceInCNY": 77.61
         },
         {
           "Name": "6TB",
           "Price": 30,
-          "PriceInCNY": 234.58
+          "PriceInCNY": 232.83
         },
         {
           "Name": "12TB",
           "Price": 60,
-          "PriceInCNY": 469.17
+          "PriceInCNY": 465.66
+        }
+      ]
+    },
+    {
+      "CountryISO": "HU",
+      "Country": "Hungary",
+      "Currency": "HUF",
+      "Plans": [
+        {
+          "Name": "50GB",
+          "Price": 399,
+          "PriceInCNY": 7.83
+        },
+        {
+          "Name": "200GB",
+          "Price": 1290,
+          "PriceInCNY": 25.32
+        },
+        {
+          "Name": "2TB",
+          "Price": 4490,
+          "PriceInCNY": 88.12
+        },
+        {
+          "Name": "6TB",
+          "Price": 12990,
+          "PriceInCNY": 254.93
+        },
+        {
+          "Name": "12TB",
+          "Price": 26990,
+          "PriceInCNY": 529.68
         }
       ]
     },
@@ -4753,27 +4753,27 @@
         {
           "Name": "50GB",
           "Price": 3.9,
-          "PriceInCNY": 7.93
+          "PriceInCNY": 7.84
         },
         {
           "Name": "200GB",
           "Price": 11.9,
-          "PriceInCNY": 24.2
+          "PriceInCNY": 23.91
         },
         {
           "Name": "2TB",
           "Price": 39.9,
-          "PriceInCNY": 81.14
+          "PriceInCNY": 80.16
         },
         {
           "Name": "6TB",
           "Price": 119.9,
-          "PriceInCNY": 243.82
+          "PriceInCNY": 240.88
         },
         {
           "Name": "12TB",
           "Price": 239.9,
-          "PriceInCNY": 487.85
+          "PriceInCNY": 481.96
         }
       ]
     },
@@ -4785,27 +4785,27 @@
         {
           "Name": "50GB",
           "Price": 1.19,
-          "PriceInCNY": 7.94
+          "PriceInCNY": 7.96
         },
         {
           "Name": "200GB",
           "Price": 3.59,
-          "PriceInCNY": 23.95
+          "PriceInCNY": 24.02
         },
         {
           "Name": "2TB",
           "Price": 11.99,
-          "PriceInCNY": 79.97
+          "PriceInCNY": 80.21
         },
         {
           "Name": "6TB",
           "Price": 34.99,
-          "PriceInCNY": 233.38
+          "PriceInCNY": 234.08
         },
         {
           "Name": "12TB",
           "Price": 69.99,
-          "PriceInCNY": 466.83
+          "PriceInCNY": 468.23
         }
       ]
     },
@@ -4817,27 +4817,27 @@
         {
           "Name": "50GB",
           "Price": 1.19,
-          "PriceInCNY": 7.94
+          "PriceInCNY": 7.96
         },
         {
           "Name": "200GB",
           "Price": 3.49,
-          "PriceInCNY": 23.28
+          "PriceInCNY": 23.35
         },
         {
           "Name": "2TB",
           "Price": 11.99,
-          "PriceInCNY": 79.97
+          "PriceInCNY": 80.21
         },
         {
           "Name": "6TB",
           "Price": 34.99,
-          "PriceInCNY": 233.38
+          "PriceInCNY": 234.08
         },
         {
           "Name": "12TB",
           "Price": 69.99,
-          "PriceInCNY": 466.83
+          "PriceInCNY": 468.23
         }
       ]
     },
@@ -4849,27 +4849,27 @@
         {
           "Name": "50GB",
           "Price": 1.19,
-          "PriceInCNY": 7.94
+          "PriceInCNY": 7.96
         },
         {
           "Name": "200GB",
           "Price": 3.49,
-          "PriceInCNY": 23.28
+          "PriceInCNY": 23.35
         },
         {
           "Name": "2TB",
           "Price": 11.99,
-          "PriceInCNY": 79.97
+          "PriceInCNY": 80.21
         },
         {
           "Name": "6TB",
           "Price": 34.99,
-          "PriceInCNY": 233.38
+          "PriceInCNY": 234.08
         },
         {
           "Name": "12TB",
           "Price": 69.99,
-          "PriceInCNY": 466.83
+          "PriceInCNY": 468.23
         }
       ]
     },
@@ -4881,27 +4881,27 @@
         {
           "Name": "50GB",
           "Price": 1.19,
-          "PriceInCNY": 7.94
+          "PriceInCNY": 7.96
         },
         {
           "Name": "200GB",
           "Price": 3.49,
-          "PriceInCNY": 23.28
+          "PriceInCNY": 23.35
         },
         {
           "Name": "2TB",
           "Price": 11.99,
-          "PriceInCNY": 79.97
+          "PriceInCNY": 80.21
         },
         {
           "Name": "6TB",
           "Price": 34.99,
-          "PriceInCNY": 233.38
+          "PriceInCNY": 234.08
         },
         {
           "Name": "12TB",
           "Price": 69.99,
-          "PriceInCNY": 466.83
+          "PriceInCNY": 468.23
         }
       ]
     },
@@ -4913,27 +4913,27 @@
         {
           "Name": "50GB",
           "Price": 1.19,
-          "PriceInCNY": 7.94
+          "PriceInCNY": 7.96
         },
         {
           "Name": "200GB",
           "Price": 3.69,
-          "PriceInCNY": 24.61
+          "PriceInCNY": 24.69
         },
         {
           "Name": "2TB",
           "Price": 11.99,
-          "PriceInCNY": 79.97
+          "PriceInCNY": 80.21
         },
         {
           "Name": "6TB",
           "Price": 34.99,
-          "PriceInCNY": 233.38
+          "PriceInCNY": 234.08
         },
         {
           "Name": "12TB",
           "Price": 69.99,
-          "PriceInCNY": 466.83
+          "PriceInCNY": 468.23
         }
       ]
     },
@@ -4945,27 +4945,27 @@
         {
           "Name": "50GB",
           "Price": 1.19,
-          "PriceInCNY": 7.94
+          "PriceInCNY": 7.96
         },
         {
           "Name": "200GB",
           "Price": 3.49,
-          "PriceInCNY": 23.28
+          "PriceInCNY": 23.35
         },
         {
           "Name": "2TB",
           "Price": 11.99,
-          "PriceInCNY": 79.97
+          "PriceInCNY": 80.21
         },
         {
           "Name": "6TB",
           "Price": 34.99,
-          "PriceInCNY": 233.38
+          "PriceInCNY": 234.08
         },
         {
           "Name": "12TB",
           "Price": 69.99,
-          "PriceInCNY": 466.83
+          "PriceInCNY": 468.23
         }
       ]
     },
@@ -4977,27 +4977,27 @@
         {
           "Name": "50GB",
           "Price": 12,
-          "PriceInCNY": 8.07
+          "PriceInCNY": 8.06
         },
         {
           "Name": "200GB",
           "Price": 39,
-          "PriceInCNY": 26.22
+          "PriceInCNY": 26.2
         },
         {
           "Name": "2TB",
           "Price": 129,
-          "PriceInCNY": 86.74
+          "PriceInCNY": 86.65
         },
         {
           "Name": "6TB",
           "Price": 399,
-          "PriceInCNY": 268.28
+          "PriceInCNY": 268
         },
         {
           "Name": "12TB",
           "Price": 799,
-          "PriceInCNY": 537.23
+          "PriceInCNY": 536.68
         }
       ]
     },
@@ -5009,27 +5009,27 @@
         {
           "Name": "50GB",
           "Price": 4.99,
-          "PriceInCNY": 8.1
+          "PriceInCNY": 8.06
         },
         {
           "Name": "200GB",
           "Price": 14.99,
-          "PriceInCNY": 24.33
+          "PriceInCNY": 24.22
         },
         {
           "Name": "2TB",
           "Price": 49.99,
-          "PriceInCNY": 81.13
+          "PriceInCNY": 80.78
         },
         {
           "Name": "6TB",
           "Price": 149.99,
-          "PriceInCNY": 243.41
+          "PriceInCNY": 242.38
         },
         {
           "Name": "12TB",
           "Price": 299.99,
-          "PriceInCNY": 486.85
+          "PriceInCNY": 484.77
         }
       ]
     },
@@ -5041,27 +5041,27 @@
         {
           "Name": "50GB",
           "Price": 0.99,
-          "PriceInCNY": 8.58
+          "PriceInCNY": 8.56
         },
         {
           "Name": "200GB",
           "Price": 2.99,
-          "PriceInCNY": 25.9
+          "PriceInCNY": 25.84
         },
         {
           "Name": "2TB",
           "Price": 8.99,
-          "PriceInCNY": 77.87
+          "PriceInCNY": 77.7
         },
         {
           "Name": "6TB",
           "Price": 26.99,
-          "PriceInCNY": 233.8
+          "PriceInCNY": 233.29
         },
         {
           "Name": "12TB",
           "Price": 54.99,
-          "PriceInCNY": 476.34
+          "PriceInCNY": 475.3
         }
       ]
     },
@@ -5073,27 +5073,27 @@
         {
           "Name": "50GB",
           "Price": 9,
-          "PriceInCNY": 8.69
+          "PriceInCNY": 8.7
         },
         {
           "Name": "200GB",
           "Price": 25,
-          "PriceInCNY": 24.13
+          "PriceInCNY": 24.17
         },
         {
           "Name": "2TB",
           "Price": 89,
-          "PriceInCNY": 85.91
+          "PriceInCNY": 86.04
         },
         {
           "Name": "6TB",
           "Price": 269,
-          "PriceInCNY": 259.66
+          "PriceInCNY": 260.06
         },
         {
           "Name": "12TB",
           "Price": 549,
-          "PriceInCNY": 529.93
+          "PriceInCNY": 530.75
         }
       ]
     }
